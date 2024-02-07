@@ -1,1 +1,1 @@
-lich-bot
+[lich-bot](https://github.com/freerdp/freerdp/wiki)
